@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PERT Project Analysis Tool</title>
+<link rel="icon" href="icons/icon48.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div id="splash" role="dialog" aria-label="Welcome"><div class="sp-mark" aria-hidden="true"></div><div class="sp-co">NEXUS INDUSTRIES</div><div class="sp-by">Nabil Alfahmi Labib Aset</div><div class="sp-rule"></div><div class="sp-app">PERT Project Analysis Tool</div><div class="sp-bar"><i></i></div><div class="sp-skip">Klik atau tekan tombol apa saja untuk lanjut</div></div>
+<aside class="side">
+  <div class="brand"><span class="mark" aria-hidden="true"></span><div><b>PERT</b><small>Project Analysis</small></div></div>
+  <nav id="nav">
+    <button data-view="dashboard" class="on">Dashboard</button>
+    <button data-view="project">1 · Project</button>
+    <button data-view="activities">2 · Activities</button>
+    <button data-view="schedule">3 · Schedule (CPM)</button>
+    <button data-view="probability">4 · Probability</button>
+    <button data-view="scenarios">5 · Scenarios</button>
+    <button data-view="report">6 · Report</button>
+  </nav>
+  <p class="side-note">Data is stored locally in this browser. Nothing leaves your machine.</p>
+</aside>
+<div class="wrap">
+  <header class="top">
+    <label>Project <select id="projSelect"></select></label>
+    <button id="pNew">New</button><button id="pRename">Rename</button><button id="pDup">Duplicate</button><button id="pDel" class="danger">Delete</button><button id="pReset" class="danger">Reset data</button>
+    <span class="grow"></span>
+    <button id="pExportJson">Export JSON</button><button id="pImportJson">Import JSON</button>
+    <input type="file" id="fileJson" accept=".json,application/json" hidden>
+    <input type="file" id="fileCsv" accept=".csv,text/csv" hidden>
+  </header>
+  <div id="banner"></div>
+  <main>
+    <section id="v-dashboard" class="view on"></section>
+    <section id="v-project" class="view"></section>
+    <section id="v-activities" class="view"></section>
+    <section id="v-schedule" class="view"></section>
+    <section id="v-probability" class="view"></section>
+    <section id="v-scenarios" class="view"></section>
+    <section id="v-report" class="view"></section>
+  </main>
+</div>
+<div class="wm" aria-hidden="true"><b>NEXUS INDUSTRIES</b><i>Nabil Alfahmi Labib Aset</i></div>
+<script src="js/stats.js"></script>
+<script src="js/validation.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/network.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/io.js"></script>
+<script src="js/app.js"></script>
+<script src="js/splash.js"></script>
+</body>
+</html>
